@@ -18,3 +18,10 @@ The MCU is responsible for the "low level" operations inside the unit and to tie
 
 The sequence clearly displays that the Android part is not involved in any of these operations. You can put the car in reverse while Android boots, and it will still work. It doesn't consume much power and is powered at all times, even when the ignition is off. It's responsible for correctly shutting down android when the ignition is turned off to avoid draining the battery.
 
+## Android
+
+The units contain an android [daugther board](https://www.techopedia.com/definition/6772/daughterboard) (which sometimes is replacable and updatable, ask your vendor) that run the android part of the head unit. We've come to see several versions of this daugtherboard. Which I will refer to as android generations:
+
+* Gen 1, which was an Android 4.4 [Rockchip PX3](http://www.rock-chips.com/a/en/products/rkpower/2015/1125/730.html) based unit with 1GB RAM and 16GB of ROM. There are some semi upgraded versions around with either a PX5 or higher (5, 6) android versions or 2GB of RAM.
+* Gen 2, which was an Android 7.1 [Rockchip PX3](http://www.rock-chips.com/a/en/products/rkpower/2015/1125/730.html) based unit with 2GB RAM and 32GB of ROM. The units with these boards have two usb ports instead of one.
+* Gen 3a, which is an Android 8.0 (and now 9.0) with a [Rockchip RX3399](http://www.rock-chips.com/a/en/products/RK33_Series/2016/0419/758.html) which is conveniently referred to by the Chinese as PX6 (although that processor does not exist).
