@@ -9,6 +9,8 @@ The first important part of the unit is the MCU. A [microcontroller unit](http:/
 Our head units contain an [STM32F105RB MCU ](https://www.st.com/en/microcontrollers-microprocessors/stm32f105rb.html). The STM32F105RB connectivity line MCU incorporates the high-performance ARM® Cortex®-M3 32-bit RISC core operating at a 72 MHz frequency, high-speed embedded memories (Flash memory of 128K Kbytes and SRAM 64 Kbytes), and an extensive range of enhanced I/Os and peripherals connected to two APB buses. In our head unit it's connected to the [CAN bus](https://en.wikipedia.org/wiki/CAN_bus) of the car and the can bus of the original radio (it kind of sits in between to intercept the steering button signals).
 It's connected via [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter) (serial port) to the android board and its connected via [GPIO](https://en.wikipedia.org/wiki/General-purpose_input/output) to the [TW8836](https://www.renesas.com/eu/en/products/audio-video/display/display-processors/device/TW8836.html) video processor.
 
+![MCU in our units. Courtesy of dice66 on Bimmerpost](https://raw.githubusercontent.com/chinesebmwheadunits/chinesebmwheadunits.github.io/master/images/mcu.jpg)
+
 The MCU is responsible for the "low level" operations inside the unit and to tie everything together. For instance if we put the transmission in reverse, the following events and actions will take place:
 
 * The reverse signal is captured by the MCU, listening on the CAN bus for incoming messages.
