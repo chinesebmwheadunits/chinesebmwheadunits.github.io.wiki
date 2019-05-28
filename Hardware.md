@@ -8,3 +8,13 @@ The first important part of the unit is the MCU. A [microcontroller unit](http:/
 
 Our head units contain an [STM32F105RB MCU ](https://www.st.com/en/microcontrollers-microprocessors/stm32f105rb.html). The STM32F105RB connectivity line MCU incorporates the high-performance ARM® Cortex®-M3 32-bit RISC core operating at a 72 MHz frequency, high-speed embedded memories (Flash memory of 128K Kbytes and SRAM 64 Kbytes), and an extensive range of enhanced I/Os and peripherals connected to two APB buses. In our head unit it's connected to the [CAN bus](https://en.wikipedia.org/wiki/CAN_bus) of the car and the can bus of the original radio (it kind of sits in between to intercept the steering button signals).
 It's connected via [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter) (serial port) to the android board and its connected via [GPIO](https://en.wikipedia.org/wiki/General-purpose_input/output) to the [TW8836](https://www.renesas.com/eu/en/products/audio-video/display/display-processors/device/TW8836.html) video processor.
+
+The MCU is responsible for the "low level" operations inside the unit and to tie everything together. For instance if we put the transmission in reverse, the following events and actions will take place:
+
+* The reverse signal is captured by the MCU, listening on the CAN bus for incoming messages.
+* The MCU sends a signal to the TW8836 video processor to switch to the reverse camera as video source. It also tells the TW8836 to display several overlays (tracks, parking sensors and buttons) above the reverse camera image.
+* It switches audio source (when configured) from android to the reverse camera.
+* It captures steering angle info and translates it into tracks on screen, which it then sends to the TW8836 to display.
+
+The sequence clearly displays that the Android part is not involved in any of these operations. You can put the car in reverse while Android boots, and it will still work. It doesn't consume much power and is powered at all times, even when the ignition is off. It's responsible for correctly shutting down android when the ignition is turned off to avoid draining the battery.
+
