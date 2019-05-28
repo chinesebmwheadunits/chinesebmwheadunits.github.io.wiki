@@ -1,0 +1,1 @@
+These units come in different variants and improve as time evolves. There are a lot of commonalities as well, so we will start with the basic parts that every unit has.
