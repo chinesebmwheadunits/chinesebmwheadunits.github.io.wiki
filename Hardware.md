@@ -36,3 +36,5 @@ The units contain an android [daugther board](https://www.techopedia.com/definit
 The Renasas (used to be Intersil) [TW8836](https://www.renesas.com/eu/en/products/audio-video/display/display-processors/device/TW8836.html) is a highly integrated LCD video processor that incorporates many of the features required to create multipurpose LCD display systems into a single package. It switches audio and video inputs, converts analog sources to digital and features font display and 9 overlays for displaying bitmaps. It also handles touch input from the touch layer of the LCD, and drives LCD output.
 
 ![TW8836. Courtesy of dice66 on Bimmerpost](https://raw.githubusercontent.com/chinesebmwheadunits/chinesebmwheadunits.github.io/master/images/TW8836.jpg)
+
+One of the functions it provides is passing through the original video signal so that you can see the display of your Mask, CCC, CIC or NBT computer system in your BMW.
