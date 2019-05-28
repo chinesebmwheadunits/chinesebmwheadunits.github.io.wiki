@@ -30,3 +30,7 @@ The units contain an android [daugther board](https://www.techopedia.com/definit
 * Gen 3b, which is an Android 8.0 (and now 9.0) with a [Qualcomm Snapdragon 625](https://www.qualcomm.com/products/snapdragon-625-mobile-platform). It has 2GB RAM and 32GB of ROM. Some 4GB RAM versions seem to exist as well.
 
 ![Android Gen2 daughter board. Courtesy of teletype on XDA developers.](https://raw.githubusercontent.com/chinesebmwheadunits/chinesebmwheadunits.github.io/master/images/Android.jpg)
+
+## TW8836
+
+The Renasas (used to be Intersil) [TW8836](https://www.renesas.com/eu/en/products/audio-video/display/display-processors/device/TW8836.html) is a highly integrated LCD video processor that incorporates many of the features required to create multipurpose LCD display systems into a single package. It switches audio and video inputs, converts analog sources to digital and features font display and 9 overlays for displaying bitmaps. It also handles touch input from the touch layer of the LCD, and drives LCD output.
