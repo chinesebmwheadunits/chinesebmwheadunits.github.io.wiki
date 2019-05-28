@@ -5,4 +5,8 @@ Most units replace the original screen from BMW with a screen that incorporates 
 
 ## Features
 
-Have a look at the [Features page](Features).
+Have a look at the [Features page](Features) to see what these units can and cannot do.
+
+## Hardware
+
+These units come in different flavours and specs. You can read all about it [here](Hardware).
