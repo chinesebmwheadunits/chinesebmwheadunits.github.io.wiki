@@ -28,3 +28,5 @@ The units contain an android [daugther board](https://www.techopedia.com/definit
 * Gen 2, which was an Android 7.1 [Rockchip PX3](http://www.rock-chips.com/a/en/products/rkpower/2015/1125/730.html) based unit with 2GB RAM and 32GB of ROM. The units with these boards have two usb ports instead of one.
 * Gen 3a, which is an Android 8.0 (and now 9.0) with a [Rockchip RX3399](http://www.rock-chips.com/a/en/products/RK33_Series/2016/0419/758.html) which is conveniently referred to by the Chinese as PX6 (although that processor does not exist). It has 2GB RAM and 32GB of ROM. Some 4GB RAM versions seem to exist as well.
 * Gen 3b, which is an Android 8.0 (and now 9.0) with a [Qualcomm Snapdragon 625](https://www.qualcomm.com/products/snapdragon-625-mobile-platform). It has 2GB RAM and 32GB of ROM. Some 4GB RAM versions seem to exist as well.
+
+![Android Gen2 daughter board. Courtesy of teletype on XDA developers.](https://raw.githubusercontent.com/chinesebmwheadunits/chinesebmwheadunits.github.io/master/images/Android.jpg)
