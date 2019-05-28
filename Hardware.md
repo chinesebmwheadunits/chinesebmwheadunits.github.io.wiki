@@ -38,3 +38,12 @@ The Renasas (used to be Intersil) [TW8836](https://www.renesas.com/eu/en/product
 ![TW8836. Courtesy of dice66 on Bimmerpost](https://raw.githubusercontent.com/chinesebmwheadunits/chinesebmwheadunits.github.io/master/images/TW8836.jpg)
 
 One of the functions it provides is passing through the original video signal so that you can see the display of your Mask, CCC, CIC or NBT computer system in your BMW.
+
+## Mainboard variants.
+
+There are a lot of variants of these units around. Partly this is because BMW has a lot of different models as well. Expect units for every [Exx and Fxx series BMW out there](https://www.carmagazine.co.uk/car-news/industry-news/bmw/all-the-bmw-e-and-f-codenames-explained/). BMW also went through different iterations of it's [I-Drive car computer / navigation combo](https://www.bimmer-tech.net/blog/item/54-bmw-cic-nbt-nbtevo) (CCC (and mask), CIC, NBT). So it can happen that a model got an update from CCC tot CIC while maintaining the same model designation. Always make sure that your head unit matches the car and model year.
+The units themselves are produced by different manufacturers although they share the software / hardware platform. There are likely software and hardware differences between manufacturers. Big ones seem to be [UGO Digital Electronics Co.,Ltd](http://www.ugode.com/) and [Shenzhen Geshi Electronic Technology Co., Ltd](http://www.szgeshi.com/).
+
+## A word of caution.
+
+There are many different [firmware versions](Software#Firmware) for these units. As said previously, the combination of BMW model, I-drive generation, manufacturer and hardware version of the unit itself dictate the final design of the Mainboard and MCU firmware. A firmware from another unit is not necessarily compatible with your unit. The [Firmware] page explains in more detail which updates you can install and which ones you cannot. The unit provides some protection, by refusing to flash, but this does not seem to be 100% safe. Some people have bricked their units. Beware!
