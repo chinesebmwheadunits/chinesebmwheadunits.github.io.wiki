@@ -1,6 +1,6 @@
 These units come in different variants and improve as time evolves. There are a lot of commonalities as well, so we will start with the basic parts that every unit has. It is important to understand that these units incorporate different parts working together to provide a "seamless and integrated" experience. To some extent they succeed, sometimes the manufacturers fail miserably. Understanding the functions of the different parts will allow you to understand the limitations and sometimes work around them.
 
-These units are wanted for their [Features] and integration in the Car, but as it's not designed by BMW nor Google, it's impossible to achieve the same level of integration as a factory unit. They are very good however and breath new life into years old car infotainment systems. 
+These units are wanted for their [Features](Features) and integration in the Car, but as it's not designed by BMW nor Google, it's impossible to achieve the same level of integration as a factory unit. They are very good however and breath new life into years old car infotainment systems. 
 
 ## MCU
 
@@ -46,4 +46,4 @@ The units themselves are produced by different manufacturers although they share
 
 ## A word of caution.
 
-There are many different [firmware versions](Software#Firmware) for these units. As said previously, the combination of BMW model, I-drive generation, manufacturer and hardware version of the unit itself dictate the final design of the Mainboard and MCU firmware. A firmware from another unit is not necessarily compatible with your unit. The [Firmware] page explains in more detail which updates you can install and which ones you cannot. The unit provides some protection, by refusing to flash, but this does not seem to be 100% safe. Some people have bricked their units. Beware!
+There are many different [firmware versions](Software#Firmware) for these units. As said previously, the combination of BMW model, I-drive generation, manufacturer and hardware version of the unit itself dictate the final design of the Mainboard and MCU firmware. A firmware from another unit is not necessarily compatible with your unit. The [Firmware page ](Software#Firmware) explains in more detail which updates you can install and which ones you cannot. The unit provides some protection, by refusing to flash, but this does not seem to be 100% safe. Some people have bricked their units. Beware!
