@@ -6,3 +6,9 @@ To change the car type in the settings menu:
 
 * Go to factory setup (code is probably either 1314 or 2018).
 * Change your car type. When your Car is not listed, choose something that is closest to your system. Try multiple if you have to.
+
+## When I select reverse, the sound stops playing.
+This is a feature that can be disabled from the factory setup:
+
+* Go to factory setup (code is probably either 1314 or 2018).
+* Change the BackcarSnd option.
