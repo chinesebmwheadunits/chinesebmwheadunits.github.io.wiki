@@ -12,3 +12,12 @@ This is a feature that can be disabled from the factory setup:
 
 * Go to factory setup (code is probably either 1314 or 2018).
 * Change the BackcarSnd option.
+
+## My GPS is slow to start or it loses fix in tunnels.
+
+There is an app for that. Credits to pipould for a solution:
+
+* I switched the GPS input to the original BMW one, lighting fast, fixes in seconds vs minutes for a cold boot. * I installed an app to keep the GPS on all time: https://play.google.com/store/apps/d...om.a13.gpslock
+* Coupled with an app to ensure it starts the previous at boot: https://play.google.com/store/apps/d...com.startupapp
+
+Result: The unit boots, as soon as it locks GPS it starts here maps. As it's plugged with the BMW antenna, it's near instant.
