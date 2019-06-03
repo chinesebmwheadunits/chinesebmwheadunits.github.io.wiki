@@ -21,3 +21,18 @@ There is an app for that. Credits to pipould for a solution:
 * Coupled with an app to ensure it starts the previous at boot: https://play.google.com/store/apps/d...com.startupapp
 
 Result: The unit boots, as soon as it locks GPS it starts here maps. As it's plugged with the BMW antenna, it's near instant.
+
+## Can I change the ring tone of the carkit?
+
+Yes you can. Make sure you have an mp3 with your favourite tune. You should first connect to the Android Debug Bridge (ADB) through USB or [WIFI](Android-Wifi-Debugging). Then issue the following commands:
+
+``
+adb root
+adb remount
+adb push <path to local ring.mp3> /system/ring.mp3
+``
+This will:
+
+* Make sure that adb runs as root on the device.
+* Remounts the system partition as read write.
+* Pushes your local ringtone mp3 to the right location on the system partition.
