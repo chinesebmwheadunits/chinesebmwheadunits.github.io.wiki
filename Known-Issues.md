@@ -26,11 +26,11 @@ Result: The unit boots, as soon as it locks GPS it starts here maps. As it's plu
 
 Yes you can. Make sure you have an mp3 with your favourite tune. You should first connect to the Android Debug Bridge (ADB) through USB or [WIFI](Android-Wifi-Debugging). Then issue the following commands:
 
-``
+```
 adb root
 adb remount
 adb push <path to local ring.mp3> /system/ring.mp3
-``
+```
 This will:
 
 * Make sure that adb runs as root on the device.
