@@ -18,4 +18,28 @@ We are making progress with reverse engineering the MCU and understanding the co
 
 ## MCU
 
+There are multiple variants of the MCU firmware around for different versions of the Hardware board. To identify your version have a look at the settings -> settings info page:
+
+![MCU version](https://raw.githubusercontent.com/chinesebmwheadunits/chinesebmwheadunits.github.io/master/images/mcuversion.jpg)
+
+The version string for the mcu consists of several parts. For the image above these parts are:
+
+* **415144** This is a head unit model code. It's an hexadecimal representation of the first three bytes of a 10 byte model code that is stored at the end of a firmware file (and in flash memory). If this model code does not match with your unit you will not be able to flash the MCU. The head unit will silently fail and hang at "Ready to upgrade, please wait...".
+* **bLZH** This is probably the [manufacturer code](Hardware#mainboard-variants). The b is unknown but always the same (bmw?), LZH and GS are two manufacturers of the unit.
+* **CCC** This is the [I-drive navigation variant](Hardware#mainboard-variants) of the car. BMW has gone through multiple generations of the I-drive/navigation combo. It is possible to cross flash CCC / CIC / NBT firmwares but this will probably stop the unit from functioning correctly. Verify whether you have an CCC / CIC / NBT firmware.
+* **HW8** Hardware revision of the board. Verify that it matches.
+* **180921** Firmware revision date in format YYMMDD. You can crossflash different versions but ideally you get the latest. This is the only part of the firmware string that is not relevant for flashing.
+
+Firmwares are available from 
+
+https://github.com/chinesebmwheadunits/mcu. There are patched versions that disable the auto dimming feature. If you have a version of a firmware that is not listed, but where you have the mcuupdate.bin file, please create an issue in the repository so we can list it and patch it to disable the auto dimming feature.
+
 ### Updating the firmware
+
+The procedure for updating the firmware is listed below:
+
+1. Format an USB drive (or SD card) as FAT32 with an MBR (not GUID!) partition table.
+2. Place the mcuupdate.bin file in the root of the drive or SD card.
+3. Navigate to settings -> system info on the unit.
+4. Press the Firmware Upgrade button. Click on the check mark to apply the firmware update.
+5. Wait for the firmware update to complete. It should count from 0 to 100%. It will automatically reboot the unit after the update is complete.
