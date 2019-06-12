@@ -10,3 +10,7 @@ Have a look at the [Features page](Features) to see what these units can and can
 ## Hardware
 
 These units come in different flavours and specs. You can read all about it [here](Hardware).
+
+## Software
+
+The Chinese software on these units has some serious flaws. Good news is that with every released unit, the quality seems to be improving. Bad news is that after sales support is pretty non-existent and most users will never receive updates from their sellers. However there are some things you can improve yourself. You can all read about it at the [Software page](https://github.com/chinesebmwheadunits/chinesebmwheadunits.github.io/wiki/Software).
