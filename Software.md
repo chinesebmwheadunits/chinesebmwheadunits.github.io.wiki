@@ -1,3 +1,10 @@
+The Chinese software on these units has some serious flaws. Good news is that with every released unit, the quality seems to be improving. Bad news is that after sales support is pretty non-existent and most users will never receive updates from their sellers. However there are some things you can improve yourself:
+
+* The android part is usually upgradable and generic for all units as long as you stay on the same API level e.g. Android Release. So you can update any 7.1 unit with a newer 7.1 image, any 8.0 unit with a newer 8.0 image and so on.
+* The 7.1 and 8.0 units are rootable.
+* The MCU is upgradable but device specific. Read about it below.
+* The EventCenter APK that runs on these units can be patched to alter some functionality of the ROM and carkit, most notable to disable the task killer and remove the telephone mute - left speaker functionality while navigating.
+
 ## Android
 
 ### Becoming root.
