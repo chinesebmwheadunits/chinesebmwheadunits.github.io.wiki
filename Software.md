@@ -33,7 +33,7 @@ The version string for the mcu consists of several parts. For the image above th
 
 * **415144** This is a head unit model code. It's an hexadecimal representation of the first three bytes of a 10 byte model code that is stored at the end of a firmware file (and in flash memory). If this model code does not match with your unit you will not be able to flash the MCU. The head unit will silently fail and hang at "Ready to upgrade, please wait...".
 * **bLZH** This is probably the [manufacturer code](Hardware#mainboard-variants). The b is unknown but always the same (bmw?), LZH and GS are two manufacturers of the unit.
-* **CCC** This is the [I-drive navigation variant](Hardware#mainboard-variants) of the car. BMW has gone through multiple generations of the I-drive/navigation combo. **It is possible to cross flash CCC / CIC / NBT firmwares but this will probably stop the unit from functioning correctly.** Verify whether you have an CCC / CIC / NBT firmware.
+* **CCC** This is the [I-drive navigation variant](Hardware#mainboard-variants) of the car. BMW has gone through multiple generations of the I-drive/navigation combo. **It is possible to cross flash CCC / CIC / NBT firmwares but this will stop the unit from functioning correctly!** Verify whether you have an CCC / CIC / NBT firmware.
 * **HW8** Hardware revision of the board. Verify that it matches.
 * **180921** Firmware revision date in format YYMMDD. You can crossflash different versions but ideally you get the latest. This is the only part of the firmware string that is not relevant for flashing.
 
