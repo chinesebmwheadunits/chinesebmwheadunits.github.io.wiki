@@ -7,6 +7,7 @@ You will need the following tools to unbrick your device:
 * tweezers
 * Philips screw driver.
 * A steady hand.
+* An USB A-A (OTG) cable.
 
 Perform the following steps to unbrick your device.
 
@@ -15,9 +16,10 @@ Perform the following steps to unbrick your device.
 3. Locate the pins that read OTG and the pins next to it.
 1. Remove the SMD 10ohm OTG resistor.
 2. Bridge the pins new to the 10ohm OTG resistor. This is the volume up key. 
-3. Powered unit and it went in to NO SIGNAL mode (too familiar with these units)
-4. Plugged in A - A with laptop.
-5. Started RKbatch tool and installed firmware as normally.
-6. Removed jumper
-7. Installed 10ohm resistor back
-8. Powered back to system
+3. Power up the unit. It will reboot in MASK mode. The screen will stay on "No Signal" during the flash process.
+4. Hook up the unit to the PC.
+5. Started [RKBATCH](https://www.rockchip.nl/downloads/) tool.
+6. Select the unit number and press upgrade. After succesful completion:
+6. Removed the bridge over the volume pins.
+7. Install back the 10ohm resistor.
+8. Power the system back on: It should boot into Android straight away.
