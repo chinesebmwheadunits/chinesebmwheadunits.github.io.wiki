@@ -9,6 +9,12 @@ The Chinese software on these units has some serious flaws. Good news is that wi
 
 ### Becoming root.
 
+To become root on android 7.1, installing SuperSU is you best bet. Other root methods are known to brick the unit and you will not be able to boot into recovery, since none of the normal hardware buttons (like power or volume) are available on these machines. There are published [root methods](rooting) for Android 7.1 and Android 8 available.
+
+### Recovery of a bricked unit (Android brick).
+
+Congratulations! You have bricked your Android part of the head unit. Symptoms are boot loops, hanging at the BMW logo or no screen at all. What will work is things controlled by the MCU, like the reverse screen. Luckily you can unbrick your unit by using an OTG cable, a soldering iron and some software tools. Go ahead and perform your [recovery](recovery).
+
 ### Native apps
 
 In this wiki we refer to all the apps that come with the unit and control unit specific things as "Native Apps". Those are mostly just front-end interfaces to MCU applications, they are android applications that have the sole purpose of displaying what the MCU is doing and controlling some of it, the actual logic processing of those operations is handled by the MCU.
