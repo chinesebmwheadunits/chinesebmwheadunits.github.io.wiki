@@ -7,6 +7,7 @@ You will need the following tools to unbrick your device:
 * tweezers
 * Philips screw driver.
 * A steady hand.
+* Correct px3.img file.
 * An USB A-A (OTG) cable.
 
 Perform the following steps to unbrick your device.
@@ -21,7 +22,7 @@ Perform the following steps to unbrick your device.
 
 6. Power up the unit. It will reboot in MASK mode. The screen will stay on "No Signal" during the flash process.
 7. Hook up the unit to the PC.
-8. Started [RKBATCH](https://www.rockchip.nl/downloads/) tool.
+8. Started [RKBATCH](https://www.rockchip.nl/downloads/) tool. Select the px3.img file.
 9. Select the unit number and press upgrade. After succesful completion:
 
 ![The RKBATCH tool flashing](https://raw.githubusercontent.com/chinesebmwheadunits/chinesebmwheadunits.github.io/master/images/batchtool.jpg)
