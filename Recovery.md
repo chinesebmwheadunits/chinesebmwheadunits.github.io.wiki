@@ -1,5 +1,3 @@
-> This method will probably work with Android 7.1 only!
-
 You will need the following tools to unbrick your device:
 
 * A soldering iron with a fine tip.
@@ -7,8 +5,10 @@ You will need the following tools to unbrick your device:
 * tweezers
 * Philips screw driver.
 * A steady hand.
-* Correct px3.img file.
+* Correct px3.img file for Android 7.1. Correct px6.zip for PX6 Android 8.0
 * An USB A-A (OTG) cable.
+
+## Android 7.1
 
 Perform the following steps to unbrick your device.
 
@@ -31,3 +31,23 @@ Perform the following steps to unbrick your device.
 11. Install back the 10ohm resistor.
 12. Power the system back on: It should boot into Android straight away.
 
+## Android 8.0
+
+1. Remove the Philips screws and the cover of the unit.
+2. Locate the Android daugtherboard that sits on top of the MCU baseboard.
+3. Remove the aluminium bracket. The resistor is hidden beneath it.
+3. Locate the pins that read OTG and the pins next to it.
+4. Remove the SMD 10ohm OTG resistor.
+5. Hook up the unit to the PC with the USB cable.
+
+Run the following commands from the platform-tools folder of the [Android SDK](https://developer.android.com/studio) (you need the command line tools only).
+
+```
+adb usb
+adb devices (only to verify the connection)
+adb root
+adb reboot sideload
+adb devices (only to verify that the device is in sideload mode)
+adb sideload px6.zip
+adb reboot
+```
