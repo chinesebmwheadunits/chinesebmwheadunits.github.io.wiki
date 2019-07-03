@@ -51,3 +51,12 @@ adb devices (only to verify that the device is in sideload mode)
 adb sideload px6.zip
 adb reboot
 ```
+
+## Formatting your /data partition.
+
+It might be that your /data partition got to a point that your unit does not function correctly anymore. It can be wiped and formatted during a system update / restore by renaming the android update file that is placed on the USB drive:
+
+* For Android 7.1: rename from px3.img to px3_reset.img
+* For Android 8+: rename from px6.zip to px6_format.zip
+
+It will wipe your data partition and you start with a fresh android.
