@@ -36,3 +36,7 @@ This will:
 * Make sure that adb runs as root on the device.
 * Remounts the system partition as read write.
 * Pushes your local ringtone mp3 to the right location on the system partition.
+
+## My SD card or USB stick is not recognized.
+
+You need to format it as Fat32 and use the MBR parition type. Guid partition type does not work.
