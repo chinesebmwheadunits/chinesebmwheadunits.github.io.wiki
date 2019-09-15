@@ -20,3 +20,12 @@ IT's a bit difficult to get the correct SuperSU, but this seems to be the latest
 
 https://download.chainfire.eu/1220/SuperSU/SR5-SuperSU-v2.82-SR5-20171001224502.zip
 
+## Android 9.0 (Snapdragon)
+
+Latest information for Android 9.0 on Snapdragon is showing that the device itself pretty the same as on Android 8.1 byside of disabling verity.
+
+For the moment there is no feedback if this also will work for Android 9.0 on PX6 hardware.
+
+The method is described under the following link at BMW F30 forums.
+
+https://f30.bimmerpost.com/forums/showpost.php?p=25195472&postcount=173
